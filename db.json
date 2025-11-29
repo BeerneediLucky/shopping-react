@@ -1,0 +1,77 @@
+{
+  "categories": [
+    {
+      "category_id": 1,
+      "category_name": "java",
+      "id": "be9e"
+    },
+    {
+      "category_id": 2,
+      "category_name": "react",
+      "id": "d556"
+    },
+    {
+      "category_id": 3,
+      "category_name": "aws",
+      "id": "5cd7"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Pokiri Movie Scene",
+      "url": "https://www.youtube.com/embed/AvCU4wD-y7Q",
+      "description": "Pokiri Movie ",
+      "likes": 25300,
+      "dislikes": 0,
+      "views": 1000000,
+      "comments": "Thank you",
+      "category_id": 2,
+      "id": "1"
+    },
+    {
+      "id": "0879",
+      "title": "kappe varoh",
+      "url": "https://www.youtube.com/embed/-3btnbAb5TI&list=RD-3btnbAb5TI&start_radio=1",
+      "description": "Attitude Songs",
+      "likes": 15161,
+      "dislikes": 5616,
+      "views": 1000000,
+      "comments": "Good song",
+      "category_id": "1"
+    },
+    {
+      "id": "f6ba",
+      "title": "sdfsdgv",
+      "url": "https://www.youtube.com/embed/2D3rd2XeyRc&list=RD2D3rd2XeyRc&start_radio=1",
+      "description": "Attitude Songs",
+      "likes": 7256,
+      "dislikes": 7867,
+      "views": 575,
+      "comments": "Good song",
+      "category_id": "2"
+    }
+  ],
+  "admin": [
+    {
+      "admin_id": "lucky_admin",
+      "password": "lucky_password",
+      "id": "1fe1"
+    }
+  ],
+  "users": [
+    {
+      "user_id": "",
+      "user_name": "",
+      "password": "",
+      "mobile": "",
+      "id": "a937"
+    },
+    {
+      "id": "52c4",
+      "user_id": "lucky123",
+      "user_name": "Lucky",
+      "password": "987654321",
+      "mobile": "123456789"
+    }
+  ]
+}
